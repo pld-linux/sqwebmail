@@ -8,12 +8,12 @@
 Summary:	SqWebMail - Maildir Webmail CGI client
 Summary(pl.UTF-8):	SqWebMail - Klient pocztowy CGI dla skrzynek Maildir
 Name:		sqwebmail
-Version:	6.2.9
-Release:	2
+Version:	7.0.3
+Release:	1
 License:	GPL v3+
 Group:		Applications/Mail
 Source0:	https://downloads.sourceforge.net/courier/%{name}-%{version}.tar.bz2
-# Source0-md5:	bd94290cc2303656db1951aeb0754aa1
+# Source0-md5:	df2a0cd06eeeb61d0e97e5d6ce647571
 Source1:	%{name}-cron-cleancache
 Source2:	%{name}.init
 Source3:	%{name}-3.4.1-mgt.pl-beautifull_patch.tgz
@@ -30,18 +30,18 @@ BuildRequires:	autoconf >= 2.59
 BuildRequires:	automake
 BuildRequires:	courier-authlib-devel >= 0.71
 %{?with_socks:BuildRequires:	courier-sox-devel}
-BuildRequires:	courier-unicode-devel >= 2.1
+BuildRequires:	courier-unicode-devel >= 2.6
 BuildRequires:	db-devel
 BuildRequires:	expect
 BuildRequires:	fam-devel
 # or gnupg2 --with-gpg2
 BuildRequires:	gnupg >= 1.0.4
 BuildRequires:	libidn2-devel >= 2.0.5
-BuildRequires:	libstdc++-devel
+BuildRequires:	libstdc++-devel >= 6:7
 BuildRequires:	libtool >= 2:2
 BuildRequires:	openldap-devel
 BuildRequires:	pcre2-8-devel
-BuildRequires:	perl-base
+BuildRequires:	perl-base >= 5
 BuildRequires:	pkgconfig
 BuildRequires:	procps
 BuildRequires:	rpm-perlprov
@@ -50,7 +50,7 @@ BuildRequires:	sysconftool
 Requires(post,preun):	/sbin/chkconfig
 %{?with_ssl:Requires:	apache(mod_ssl)}
 Requires:	courier-authlib >= 0.71
-Requires:	courier-unicode >= 2.1
+Requires:	courier-unicode >= 2.6
 Requires:	crondaemon
 Requires:	expect
 Requires:	filesystem >= 3.0-11

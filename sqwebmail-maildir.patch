@@ -1,6 +1,6 @@
---- old/libs/pcp/pcpd.c	2004-05-02 15:57:31.000000000 +0000
-+++ new/libs/pcp/pcpd.c	2004-06-01 22:27:02.000000000 +0000
-@@ -2187,10 +2187,10 @@
+--- courier-2.0.3/libs/pcp/pcpd.C.orig	2026-04-22 11:00:03.000000000 +0200
++++ courier-2.0.3/libs/pcp/pcpd.C	2026-07-14 22:22:39.527464508 +0200
+@@ -2183,10 +2183,10 @@ static int callback_login(struct userid_
  		exit(1);
  	}
  
@@ -13,9 +13,9 @@
  			strerror(errno));
  		maildir_cache_cancel();
  		exit(1);
---- old/libs/sqwebmail/auth.c	2004-11-21 03:38:35.000000000 +0000
-+++ new/libs/sqwebmail/auth.c	2004-12-20 21:46:53.000000000 +0000
-@@ -79,7 +79,7 @@
+--- courier-2.0.3/libs/sqwebmail/auth.C.orig	2026-04-22 11:00:03.000000000 +0200
++++ courier-2.0.3/libs/sqwebmail/auth.C	2026-07-14 22:23:37.700482691 +0200
+@@ -73,7 +73,7 @@ static int login_maildir(const char *mai
  	if (!maildir || !*maildir)
  		maildir=getenv("MAILDIRPATH");
  	if (!maildir || !*maildir)
@@ -24,9 +24,9 @@
  	if (chdir(maildir))	return (-1);
  	maildir_loginexec();
  	return (0);
---- old/libs/sqwebmail/sqwebmaild.dist.in	2004-05-09 03:32:01.000000000 +0000
-+++ new/libs/sqwebmail/sqwebmaild.dist.in	2004-06-01 22:22:10.000000000 +0000
-@@ -32,7 +32,7 @@ DEBUG_LOGIN=0
+--- courier-0.78.2.orig/libs/sqwebmail/sqwebmaild.dist.in	2007-02-10 04:16:35.000000000 +0100
++++ courier-0.78.2/libs/sqwebmail/sqwebmaild.dist.in	2010-05-08 23:27:21.835978217 +0200
+@@ -32,7 +32,7 @@
  #
  # MAILDIRPATH - directory name of the maildir directory.
  
@@ -35,8 +35,8 @@
  
  ##NAME: SQWEBMAIL_PREFORK:0
  #
---- old/libs/sqwebmail/sqwebmail.h	2004-02-29 20:30:56.000000000 +0000
-+++ new/libs/sqwebmail/sqwebmail.h	2004-04-15 11:43:45.000000000 +0000
+--- courier-0.78.2.orig/libs/sqwebmail/sqwebmail.h	2007-02-24 20:02:59.000000000 +0100
++++ courier-0.78.2/libs/sqebmail/sqwebmail.h	2010-05-08 23:27:21.835978217 +0200
 @@ -25,7 +25,7 @@
  
  /* Location of the user's Maildir */

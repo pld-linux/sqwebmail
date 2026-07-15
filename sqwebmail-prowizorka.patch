@@ -1,11 +1,11 @@
---- old/libs/sqwebmail/sqwebmail.c	2003-11-18 02:42:44.000000000 +0000
-+++ new/libs/sqwebmail/sqwebmail.c	2004-02-20 16:27:39.000000000 +0000
-@@ -2759,7 +2759,7 @@
+--- sqwebmail-7.0.3/libs/sqwebmail/sqwebmail.C.orig	2026-05-21 11:00:04.000000000 +0200
++++ sqwebmail-7.0.3/libs/sqwebmail/sqwebmail.C	2026-07-15 06:26:55.603814681 +0200
+@@ -2536,7 +2536,7 @@ static void main2()
  				((rm=getenv("CONTENT_TYPE")) != 0 &&
  				strncasecmp(rm,"multipart/form-data;", 20)
  					== 0)))
 -			emsg("multipart/formdata posts not allowed","");
-+//			emsg("multipart/formdata posts not allowed","");
++			; /* emsg("multipart/formdata posts not allowed",""); */
  
  		/* Some additional safety checks */
  
